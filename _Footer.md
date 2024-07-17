@@ -1,4 +1,4 @@
-## <img alt="Logo" src="https://repository-images.githubusercontent.com/829452712/23fab41b-dc90-4b94-b123-54b8ad8fac6f" width="600" />
+## <img alt="Logo" src="https://repository-images.githubusercontent.com/829452712/23fab41b-dc90-4b94-b123-54b8ad8fac6f" width="500" />
 
 Контроль доступа: аутентификация, авторизация, single-sign-on, федерация.
 
