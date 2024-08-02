@@ -99,11 +99,11 @@ DS_DIRMGRPASSWD=passw0rd" > conf.file && java -jar openam-configurator-tool*.jar
 
 Откройте консоль администратора. В верхнем меню выберите пункт Configure → Global Services. 
 
-![OpenAM Global Services](images/oauth2-oidc-1c/5-openam-global-services.png)
+![OpenAM Global Services](https://raw.githubusercontent.com/wiki/3A-Systems/OpenAM/images/oauth2-oidc-1c/5-openam-global-services.png)
 
 Далее перейдите в CORS Settings и включите поддержку CORS
 
-![OpenAM CORS Settings](images/oauth2-oidc-1c/6-openam-cors-settings.png)
+![OpenAM CORS Settings](https://raw.githubusercontent.com/wiki/3A-Systems/OpenAM/images/oauth2-oidc-1c/6-openam-cors-settings.png)
 
 Убедитесь, что в Accepted Methods  присутствуют методы GET и POST. Сохраните изменения.
 
