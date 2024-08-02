@@ -60,19 +60,19 @@ DS_DIRMGRPASSWD=passw0rd" > conf.file && java -jar openam-configurator-tool*.jar
 
 Выберите требуемый realm. В разделе Dashboard кликните на элементе Configure OAuth Provider 
 
-![OpenAM Configure OAuth Provider](images/oauth2-oidc-1c/0-openam-configure-oauth-provider.png)
+![OpenAM Configure OAuth Provider](https://raw.githubusercontent.com/wiki/3A-Systems/OpenAM/images/oauth2-oidc-1c/0-openam-configure-oauth-provider.png)
 
 Затем Configure OpenID Connect
 
-![OpenAM Configure OpenID Connect](images/oauth2-oidc-1c/1-configure-oidc.png)
+![OpenAM Configure OpenID Connect](https://raw.githubusercontent.com/wiki/3A-Systems/OpenAM/images/oauth2-oidc-1c/1-configure-oidc.png)
 
 В открывшейся форме оставьте все настройки без изменений и нажмите кнопку “Create”
 
-![OpenAM Configure OpenID Connect Options](images/oauth2-oidc-1c/2-configure-oidc-options.png)
+![OpenAM Configure OpenID Connect Options](https://raw.githubusercontent.com/wiki/3A-Systems/OpenAM/images/oauth2-oidc-1c/2-configure-oidc-options.png)
 
 Откройте консоль администратора, перейдите в нужный realm, в меню слева выберите пункт `Services` и выберите в списке OAuth2 Provider
 
-![OpenAM Realm Services](images/oauth2-oidc-1c/3-openam-realm-services.png)
+![OpenAM Realm Services](https://raw.githubusercontent.com/wiki/3A-Systems/OpenAM/images/oauth2-oidc-1c/3-openam-realm-services.png)
 
 Найдите настройку `OAuth2 Token Signing Algorithm` и установите значение `RS256`. Для пропуска диалога на согласие доступа к данным можете включить настройку `Allow clients to skip consent`  
 
@@ -82,7 +82,7 @@ DS_DIRMGRPASSWD=passw0rd" > conf.file && java -jar openam-configurator-tool*.jar
 
 В таблице Agents нажмите кнопку New
 
-![OAuth2 OIDC Client List](images/oauth2-oidc-1c/4-oauth2-oidc-client-list.png)
+![OAuth2 OIDC Client List](https://raw.githubusercontent.com/wiki/3A-Systems/OpenAM/images/oauth2-oidc-1c/4-oauth2-oidc-client-list.png)
 
 - Введите Name (client_id) и Password (client_secret) нового приложения. Пусть client_id будет `1c_enterprise`
 - Откройте настройки приложения
@@ -111,7 +111,7 @@ DS_DIRMGRPASSWD=passw0rd" > conf.file && java -jar openam-configurator-tool*.jar
 
 Откройте консоль администратора OpenAM, перейдите в нужный realm, в меню слева выберите пункт Subjects. Задайте пароль для пользователя  `demo`. Для этого выберите его в списке пользователей, и нажмите ссылку Edit в пункте Password, введите и сохраните новый пароль. После настройки выйдите из консоли администратора.
 
-![OpenAM User List](images/oauth2-oidc-1c/7-openam-user-list)
+![OpenAM User List](https://raw.githubusercontent.com/wiki/3A-Systems/OpenAM/images/oauth2-oidc-1c/7-openam-user-list.png)
 
 # Настройка 1С
 
@@ -152,10 +152,10 @@ DS_DIRMGRPASSWD=passw0rd" > conf.file && java -jar openam-configurator-tool*.jar
 
 Откройте браузер и откройте базу 1С по URL  `http://localhost/infobase` . Вас перенаправит на аутентификацию OpenAM. Введите логин и пароль пользователя, созданного ранее. 
 
-![OpenAM Demo User Login](images/oauth2-oidc-1c/8-openam-login-demo.png)
+![OpenAM Demo User Login](https://raw.githubusercontent.com/wiki/3A-Systems/OpenAM/images/oauth2-oidc-1c/8-openam-login-demo.png)
 
 Подтвердите согласие на доступ к данным, если ранее не отключали.
 
-![OpenAM OAuth2 Consent](images/oauth2-oidc-1c/9-oauth2-consent.png)
+![OpenAM OAuth2 Consent](https://raw.githubusercontent.com/wiki/3A-Systems/OpenAM/images/oauth2-oidc-1c/9-oauth2-consent.png)
 
 Если все настроено корректно, аутентификация в 1С завершится успешно с пользователем `demo`.
