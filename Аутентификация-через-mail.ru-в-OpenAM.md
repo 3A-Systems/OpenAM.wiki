@@ -66,4 +66,4 @@
 
 После согласия, вы будете перенаправлены обратно в OpenAM с учетными данными пользователя mail.ru.
 
-![image.png](https://raw.githubusercontent.com/wiki/3A-Systems/OpenAM/images/oauth2-mailru/5-openam-mailru-profile.png)
+![OpenAM mail.ru user profile](https://raw.githubusercontent.com/wiki/3A-Systems/OpenAM/images/oauth2-mailru/5-openam-mailru-profile.png)
