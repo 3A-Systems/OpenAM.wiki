@@ -511,4 +511,4 @@ services:
 
 ![Demo Sensitive Page](https://raw.githubusercontent.com/wiki/OpenIdentityPlatform/OpenAM/images/openam-openig-otp-zts/18-demo-sensitive-page.png)
 
-Подождите 30 секунд и перезагрузите страницу. Вас снова перенаправит на аутентификацию с одноразовым кодом.draft
+Подождите 30 секунд и перезагрузите страницу. Вас снова перенаправит на аутентификацию с одноразовым кодом.
